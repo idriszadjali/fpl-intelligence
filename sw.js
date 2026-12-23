@@ -9,7 +9,7 @@ self.addEventListener('activate', (e) => {
 });
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
-  if (e.request.method !== 'GET' || url.origin !== self.location.origin || /^(fpl|gemini|news)\//.test(url.pathname.slice(ROOT.length))) return;
+  if (e.request.method !== 'GET' || url.origin !== self.location.origin || /^(fpl|gemini|news|share)\//.test(url.pathname.slice(ROOT.length))) return;
   const page = e.request.mode === 'navigate';
   // Pages skip the browser's 10-minute copy, so a new version shows the next time the app is opened.
   const req = page ? fetch(e.request.url, { cache: 'no-cache' }) : fetch(e.request);
