@@ -1,0 +1,771 @@
+{
+ "about": "Why Premier League regulars missed recent matches. oneOff = not about his place in the team.",
+ "items": [
+  {
+   "id": 31,
+   "kickoff": "2026-12-27T19:00:00Z",
+   "round": 17,
+   "player": "Konsa",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 417,
+   "kickoff": "2026-12-27T16:30:00Z",
+   "round": 17,
+   "player": "Dalot",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 469,
+   "kickoff": "2026-12-27T16:30:00Z",
+   "round": 17,
+   "player": "N.Williams",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 486,
+   "kickoff": "2026-12-27T16:30:00Z",
+   "round": 17,
+   "player": "McAtee",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 149,
+   "kickoff": "2026-12-27T14:00:00Z",
+   "round": 17,
+   "player": "Colwill",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 161,
+   "kickoff": "2026-12-27T14:00:00Z",
+   "round": 17,
+   "player": "Lavia",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 176,
+   "kickoff": "2026-12-27T14:00:00Z",
+   "round": 17,
+   "player": "Dasilva",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 183,
+   "kickoff": "2026-12-27T14:00:00Z",
+   "round": 17,
+   "player": "Rudoni",
+   "reason": "injury",
+   "oneOff": false,
+   "note": "Shoulder injury, unused sub. Lampard called him a concern for the next game too",
+   "source": "https://fantasyfootballscout.co.uk/2026/12/27/fpl-notes-pedro-injury-latest-will-rudoni-be-fit-for-gameweek-18",
+   "tries": 1
+  },
+  {
+   "id": 184,
+   "kickoff": "2026-12-27T14:00:00Z",
+   "round": 17,
+   "player": "Grimes",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 237,
+   "kickoff": "2026-12-26T20:00:00Z",
+   "round": 17,
+   "player": "Ndiaye",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 460,
+   "kickoff": "2026-12-26T20:00:00Z",
+   "round": 17,
+   "player": "Willock",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 295,
+   "kickoff": "2026-12-26T17:30:00Z",
+   "round": 17,
+   "player": "McBurnie",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 356,
+   "kickoff": "2026-12-26T17:30:00Z",
+   "round": 17,
+   "player": "Virgil",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 366,
+   "kickoff": "2026-12-26T17:30:00Z",
+   "round": 17,
+   "player": "Wirtz",
+   "reason": "illness",
+   "oneOff": true,
+   "note": "Ill in the week, on the bench at Hull. Iraola: \"couldn't even train yesterday\"",
+   "source": "https://www.rotowire.com/soccer/headlines/florian-wirtz-news-on-bench-after-illness-this-week-555268"
+  },
+  {
+   "id": 579,
+   "kickoff": "2026-12-26T17:30:00Z",
+   "round": 17,
+   "player": "Araujo",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 79,
+   "kickoff": "2026-12-26T15:00:00Z",
+   "round": 17,
+   "player": "Evanilson",
+   "reason": "discipline",
+   "oneOff": false,
+   "note": "Benched after his reaction to being taken off in GW16. Rose: \"he just needed maybe a kind of reset\"",
+   "source": "https://www.fantasyfootballscout.co.uk/2026/12/27/fpl-notes-rose-on-benching-evanilson-if-hell-start-in-gameweek-18"
+  },
+  {
+   "id": 82,
+   "kickoff": "2026-12-26T15:00:00Z",
+   "round": 17,
+   "player": "Kelleher",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 129,
+   "kickoff": "2026-12-26T15:00:00Z",
+   "round": 17,
+   "player": "Ayari",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 239,
+   "kickoff": "2026-12-26T15:00:00Z",
+   "round": 17,
+   "player": "Garner",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 254,
+   "kickoff": "2026-12-26T15:00:00Z",
+   "round": 17,
+   "player": "Robinson",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 264,
+   "kickoff": "2026-12-26T15:00:00Z",
+   "round": 17,
+   "player": "Bobb",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 268,
+   "kickoff": "2026-12-26T15:00:00Z",
+   "round": 17,
+   "player": "King",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 502,
+   "kickoff": "2026-12-26T15:00:00Z",
+   "round": 17,
+   "player": "Robertson",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 522,
+   "kickoff": "2026-12-26T15:00:00Z",
+   "round": 17,
+   "player": "Gray",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 542,
+   "kickoff": "2026-12-26T15:00:00Z",
+   "round": 17,
+   "player": "E.Le Fée",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 565,
+   "kickoff": "2026-12-26T15:00:00Z",
+   "round": 17,
+   "player": "M.Sangaré",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 569,
+   "kickoff": "2026-12-26T15:00:00Z",
+   "round": 17,
+   "player": "Gonzalo",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 580,
+   "kickoff": "2026-12-26T15:00:00Z",
+   "round": 17,
+   "player": "Charles",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 591,
+   "kickoff": "2026-12-26T15:00:00Z",
+   "round": 17,
+   "player": "Enciso",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 619,
+   "kickoff": "2026-12-26T15:00:00Z",
+   "round": 17,
+   "player": "Palacios",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 34,
+   "kickoff": "2026-12-26T12:30:00Z",
+   "round": 17,
+   "player": "Pau",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 37,
+   "kickoff": "2026-12-26T12:30:00Z",
+   "round": 17,
+   "player": "Lindelöf",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 338,
+   "kickoff": "2026-12-26T12:30:00Z",
+   "round": 17,
+   "player": "Ampadu",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 37,
+   "kickoff": "2026-12-21T20:00:00Z",
+   "round": 16,
+   "player": "Lindelöf",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 204,
+   "kickoff": "2026-12-20T14:00:00Z",
+   "round": 16,
+   "player": "Mitchell",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 472,
+   "kickoff": "2026-12-20T14:00:00Z",
+   "round": 16,
+   "player": "Murillo",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 486,
+   "kickoff": "2026-12-20T14:00:00Z",
+   "round": 16,
+   "player": "McAtee",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 542,
+   "kickoff": "2026-12-20T14:00:00Z",
+   "round": 16,
+   "player": "E.Le Fée",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 545,
+   "kickoff": "2026-12-20T14:00:00Z",
+   "round": 16,
+   "player": "Sadiki",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 619,
+   "kickoff": "2026-12-20T14:00:00Z",
+   "round": 16,
+   "player": "Palacios",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 356,
+   "kickoff": "2026-12-19T17:30:00Z",
+   "round": 16,
+   "player": "Virgil",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 264,
+   "kickoff": "2026-12-19T15:00:00Z",
+   "round": 16,
+   "player": "Bobb",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 268,
+   "kickoff": "2026-12-19T15:00:00Z",
+   "round": 16,
+   "player": "King",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 295,
+   "kickoff": "2026-12-19T15:00:00Z",
+   "round": 16,
+   "player": "McBurnie",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 460,
+   "kickoff": "2026-12-19T12:30:00Z",
+   "round": 16,
+   "player": "Willock",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 204,
+   "kickoff": "2026-12-13T19:00:00Z",
+   "round": 15,
+   "player": "Mitchell",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 432,
+   "kickoff": "2026-12-13T19:00:00Z",
+   "round": 15,
+   "player": "Mainoo",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 486,
+   "kickoff": "2026-12-13T14:00:00Z",
+   "round": 15,
+   "player": "McAtee",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 542,
+   "kickoff": "2026-12-13T14:00:00Z",
+   "round": 15,
+   "player": "E.Le Fée",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 545,
+   "kickoff": "2026-12-13T14:00:00Z",
+   "round": 15,
+   "player": "Sadiki",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 639,
+   "kickoff": "2026-12-13T14:00:00Z",
+   "round": 15,
+   "player": "Andrés",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 257,
+   "kickoff": "2026-12-12T15:00:00Z",
+   "round": 15,
+   "player": "Bassey",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 264,
+   "kickoff": "2026-12-12T15:00:00Z",
+   "round": 15,
+   "player": "Bobb",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 268,
+   "kickoff": "2026-12-12T15:00:00Z",
+   "round": 15,
+   "player": "King",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 356,
+   "kickoff": "2026-12-12T15:00:00Z",
+   "round": 15,
+   "player": "Virgil",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 372,
+   "kickoff": "2026-12-12T15:00:00Z",
+   "round": 15,
+   "player": "Mac Allister",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 619,
+   "kickoff": "2026-12-12T15:00:00Z",
+   "round": 15,
+   "player": "Palacios",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 627,
+   "kickoff": "2026-12-12T15:00:00Z",
+   "round": 15,
+   "player": "Barcola",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 229,
+   "kickoff": "2026-12-06T14:00:00Z",
+   "round": 14,
+   "player": "Tarkowski",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 264,
+   "kickoff": "2026-12-06T14:00:00Z",
+   "round": 14,
+   "player": "Bobb",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 542,
+   "kickoff": "2026-12-06T14:00:00Z",
+   "round": 14,
+   "player": "E.Le Fée",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 167,
+   "kickoff": "2026-12-05T17:30:00Z",
+   "round": 14,
+   "player": "Delap",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 486,
+   "kickoff": "2026-12-05T17:30:00Z",
+   "round": 14,
+   "player": "McAtee",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 204,
+   "kickoff": "2026-12-05T15:00:00Z",
+   "round": 14,
+   "player": "Mitchell",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 295,
+   "kickoff": "2026-12-05T15:00:00Z",
+   "round": 14,
+   "player": "McBurnie",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 619,
+   "kickoff": "2026-12-05T15:00:00Z",
+   "round": 14,
+   "player": "Palacios",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 264,
+   "kickoff": "2026-12-03T20:00:00Z",
+   "round": 13,
+   "player": "Bobb",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 13,
+   "kickoff": "2026-12-02T20:15:00Z",
+   "round": 13,
+   "player": "Rice",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 70,
+   "kickoff": "2026-12-02T20:15:00Z",
+   "round": 13,
+   "player": "Kluivert",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 106,
+   "kickoff": "2026-12-02T20:15:00Z",
+   "round": 13,
+   "player": "Thiago",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 114,
+   "kickoff": "2026-12-02T20:15:00Z",
+   "round": 13,
+   "player": "Boscagli",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 229,
+   "kickoff": "2026-12-02T20:15:00Z",
+   "round": 13,
+   "player": "Tarkowski",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 418,
+   "kickoff": "2026-12-02T20:15:00Z",
+   "round": 13,
+   "player": "Maguire",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 330,
+   "kickoff": "2026-12-02T19:30:00Z",
+   "round": 13,
+   "player": "Bogle",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 542,
+   "kickoff": "2026-12-02T19:30:00Z",
+   "round": 13,
+   "player": "E.Le Fée",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  }
+ ]
+}
