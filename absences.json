@@ -10,7 +10,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": 417,
@@ -21,7 +21,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": 469,
@@ -32,7 +32,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": 486,
@@ -63,7 +63,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": 176,
@@ -74,7 +74,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": 183,
@@ -83,9 +83,9 @@
    "player": "Rudoni",
    "reason": "injury",
    "oneOff": false,
-   "note": "Shoulder injury, unused sub. Lampard called him a concern for the next game too",
-   "source": "https://fantasyfootballscout.co.uk/2026/12/27/fpl-notes-pedro-injury-latest-will-rudoni-be-fit-for-gameweek-18",
-   "tries": 1
+   "note": "Bad bone bruising on his shoulder, had barely trained; Lampard concerned about the next game",
+   "source": "https://www.fantasyfootballscout.co.uk/2026/12/27/fpl-notes-pedro-injury-latest-will-rudoni-be-fit-for-gameweek-18",
+   "tries": 2
   },
   {
    "id": 184,
@@ -96,18 +96,17 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": 237,
    "kickoff": "2026-12-26T20:00:00Z",
    "round": 17,
    "player": "Ndiaye",
-   "reason": "unknown",
+   "reason": "tactical",
    "oneOff": false,
-   "note": "",
-   "source": "",
-   "tries": 1
+   "note": "Maresca rotating the right flank; Semenyo started instead",
+   "source": "https://www.fantasyfootballscout.co.uk/2026/12/28/fpl-notes-maresca-hints-at-keeper-change-eighth-assist-for-gvardiol"
   },
   {
    "id": 460,
@@ -118,7 +117,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": 295,
@@ -189,7 +188,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": 239,
@@ -240,7 +239,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": 522,
@@ -251,7 +250,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": 542,
@@ -272,7 +271,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": 569,
@@ -283,7 +282,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": 580,
@@ -304,7 +303,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": 619,
@@ -325,7 +324,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": 37,
