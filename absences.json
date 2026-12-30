@@ -2,6 +2,143 @@
  "about": "Why Premier League regulars missed recent matches. oneOff = not about his place in the team.",
  "items": [
   {
+   "id": 155,
+   "kickoff": "2026-12-29T20:15:00Z",
+   "round": 18,
+   "player": "Enzo",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 237,
+   "kickoff": "2026-12-29T20:15:00Z",
+   "round": 18,
+   "player": "Ndiaye",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 246,
+   "kickoff": "2026-12-29T20:15:00Z",
+   "round": 18,
+   "player": "Röhl",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 249,
+   "kickoff": "2026-12-29T20:15:00Z",
+   "round": 18,
+   "player": "Barry",
+   "reason": "rested",
+   "oneOff": false,
+   "note": "Moyes: given a rest during the busy period",
+   "source": "https://www.skysports.com/football/news/13626741/everton-0-0-man-city-geronimo-rulli-justifies-replacing-gianluigi-donnarumma-as-saves-earn-a-point"
+  },
+  {
+   "id": 384,
+   "kickoff": "2026-12-29T20:15:00Z",
+   "round": 18,
+   "player": "Donnarumma",
+   "reason": "dropped",
+   "oneOff": false,
+   "note": "Dropped after a string of errors; Rulli started",
+   "source": "https://www.ksat.com/sports/2026/12/29/rulli-shines-as-man-city-draws-0-0-at-everton-after-donnarumma-benched-leeds-up-to-4th/"
+  },
+  {
+   "id": 391,
+   "kickoff": "2026-12-29T20:15:00Z",
+   "round": 18,
+   "player": "Gvardiol",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 393,
+   "kickoff": "2026-12-29T20:15:00Z",
+   "round": 18,
+   "player": "Khusanov",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 129,
+   "kickoff": "2026-12-29T19:30:00Z",
+   "round": 18,
+   "player": "Ayari",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 280,
+   "kickoff": "2026-12-29T19:30:00Z",
+   "round": 18,
+   "player": "Coyle",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Concussion - 25% chance of playing",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 295,
+   "kickoff": "2026-12-29T19:30:00Z",
+   "round": 18,
+   "player": "McBurnie",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Thigh injury - Unknown return date",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 331,
+   "kickoff": "2026-12-29T19:30:00Z",
+   "round": 18,
+   "player": "Gudmundsson",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Groin injury - 50% chance of playing",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 526,
+   "kickoff": "2026-12-29T19:30:00Z",
+   "round": 18,
+   "player": "Solanke",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 586,
+   "kickoff": "2026-12-29T19:30:00Z",
+   "round": 18,
+   "player": "Mendy",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Thigh injury - 75% chance of playing",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
    "id": 31,
    "kickoff": "2026-12-27T19:00:00Z",
    "round": 17,
@@ -10,7 +147,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 2
+   "tries": 3
   },
   {
    "id": 417,
@@ -21,7 +158,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 2
+   "tries": 3
   },
   {
    "id": 469,
@@ -32,7 +169,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 2
+   "tries": 3
   },
   {
    "id": 486,
@@ -63,7 +200,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 2
+   "tries": 3
   },
   {
    "id": 176,
@@ -74,7 +211,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 2
+   "tries": 3
   },
   {
    "id": 183,
@@ -83,9 +220,9 @@
    "player": "Rudoni",
    "reason": "injury",
    "oneOff": false,
-   "note": "Bad bone bruising on his shoulder, had barely trained; Lampard concerned about the next game",
-   "source": "https://www.fantasyfootballscout.co.uk/2026/12/27/fpl-notes-pedro-injury-latest-will-rudoni-be-fit-for-gameweek-18",
-   "tries": 2
+   "note": "Bone bruising on shoulder; Lampard: still some pain, being assessed for GW18",
+   "source": "https://www.fantasyfootballscout.co.uk/2026/12/29/fpl-gameweek-18-team-news-tuesdays-live-injury-updates",
+   "tries": 3
   },
   {
    "id": 184,
@@ -96,7 +233,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 2
+   "tries": 3
   },
   {
    "id": 237,
@@ -117,7 +254,17 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 2
+   "tries": 3
+  },
+  {
+   "id": 282,
+   "kickoff": "2026-12-26T17:30:00Z",
+   "round": 17,
+   "player": "Giles",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
   },
   {
    "id": 295,
@@ -231,6 +378,16 @@
    "source": "https://fantasy.premierleague.com/"
   },
   {
+   "id": 316,
+   "kickoff": "2026-12-26T15:00:00Z",
+   "round": 17,
+   "player": "Emersonn",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Knee knock in training the day before; back in full training",
+   "source": "https://www.twtd.co.uk/ipswich-town-news/53503"
+  },
+  {
    "id": 502,
    "kickoff": "2026-12-26T15:00:00Z",
    "round": 17,
@@ -271,7 +428,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 2
+   "tries": 3
   },
   {
    "id": 569,
@@ -282,7 +439,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 2
+   "tries": 3
   },
   {
    "id": 580,
@@ -303,7 +460,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 2
+   "tries": 3
   },
   {
    "id": 619,
@@ -324,13 +481,23 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 2
+   "tries": 3
   },
   {
    "id": 37,
    "kickoff": "2026-12-26T12:30:00Z",
    "round": 17,
    "player": "Lindelöf",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 336,
+   "kickoff": "2026-12-26T12:30:00Z",
+   "round": 17,
+   "player": "Okafor",
    "reason": "injury",
    "oneOff": true,
    "note": "Injury doubt (FPL)",
@@ -447,10 +614,30 @@
    "source": "https://fantasy.premierleague.com/"
   },
   {
+   "id": 282,
+   "kickoff": "2026-12-19T15:00:00Z",
+   "round": 16,
+   "player": "Giles",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
    "id": 295,
    "kickoff": "2026-12-19T15:00:00Z",
    "round": 16,
    "player": "McBurnie",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 336,
+   "kickoff": "2026-12-19T15:00:00Z",
+   "round": 16,
+   "player": "Okafor",
    "reason": "injury",
    "oneOff": true,
    "note": "Injury doubt (FPL)",
@@ -551,6 +738,16 @@
    "kickoff": "2026-12-12T15:00:00Z",
    "round": 15,
    "player": "King",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Injury doubt (FPL)",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 336,
+   "kickoff": "2026-12-12T15:00:00Z",
+   "round": 15,
+   "player": "Okafor",
    "reason": "injury",
    "oneOff": true,
    "note": "Injury doubt (FPL)",
