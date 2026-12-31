@@ -2,6 +2,258 @@
  "about": "Why Premier League regulars missed recent matches. oneOff = not about his place in the team.",
  "items": [
   {
+   "id": 37,
+   "kickoff": "2026-12-30T20:15:00Z",
+   "round": 18,
+   "player": "Lindelöf",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Hamstring injury - Expected back 2 Jan",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 151,
+   "kickoff": "2026-12-30T20:15:00Z",
+   "round": 18,
+   "player": "Acheampong",
+   "reason": "tactical",
+   "oneOff": false,
+   "note": "Made way for Colwill, back from suspension",
+   "source": "https://www.chelseafc.com/en/news/article/confirmed-chelsea-line-up-vs-ipswich-town-301226"
+  },
+  {
+   "id": 315,
+   "kickoff": "2026-12-30T20:15:00Z",
+   "round": 18,
+   "player": "Fatawu",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 316,
+   "kickoff": "2026-12-30T20:15:00Z",
+   "round": 18,
+   "player": "Emersonn",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Unspecified injury - 75% chance of playing",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 356,
+   "kickoff": "2026-12-30T20:15:00Z",
+   "round": 18,
+   "player": "Virgil",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Knee injury - 25% chance of playing",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 358,
+   "kickoff": "2026-12-30T20:15:00Z",
+   "round": 18,
+   "player": "Kerkez",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended until 2 Jan",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 8,
+   "kickoff": "2026-12-30T19:30:00Z",
+   "round": 18,
+   "player": "Calafiori",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 10,
+   "kickoff": "2026-12-30T19:30:00Z",
+   "round": 18,
+   "player": "White",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 31,
+   "kickoff": "2026-12-30T19:30:00Z",
+   "round": 18,
+   "player": "Konsa",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 61,
+   "kickoff": "2026-12-30T19:30:00Z",
+   "round": 18,
+   "player": "Truffert",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended until 2 Jan",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 64,
+   "kickoff": "2026-12-30T19:30:00Z",
+   "round": 18,
+   "player": "Smith",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 68,
+   "kickoff": "2026-12-30T19:30:00Z",
+   "round": 18,
+   "player": "Tavernier",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 95,
+   "kickoff": "2026-12-30T19:30:00Z",
+   "round": 18,
+   "player": "O.Dango",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 176,
+   "kickoff": "2026-12-30T19:30:00Z",
+   "round": 18,
+   "player": "Dasilva",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 201,
+   "kickoff": "2026-12-30T19:30:00Z",
+   "round": 18,
+   "player": "Muñoz",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Knee injury - 75% chance of playing",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 204,
+   "kickoff": "2026-12-30T19:30:00Z",
+   "round": 18,
+   "player": "Mitchell",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 264,
+   "kickoff": "2026-12-30T19:30:00Z",
+   "round": 18,
+   "player": "Bobb",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Groin injury - Expected back 16 Jan",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 268,
+   "kickoff": "2026-12-30T19:30:00Z",
+   "round": 18,
+   "player": "King",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Ankle injury - Expected back 16 Jan",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 417,
+   "kickoff": "2026-12-30T19:30:00Z",
+   "round": 18,
+   "player": "Dalot",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 542,
+   "kickoff": "2026-12-30T19:30:00Z",
+   "round": 18,
+   "player": "E.Le Fée",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Knee injury - 50% chance of playing",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 551,
+   "kickoff": "2026-12-30T19:30:00Z",
+   "round": 18,
+   "player": "N.Angulo",
+   "reason": "suspension",
+   "oneOff": true,
+   "note": "Suspended until 2 Jan",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 558,
+   "kickoff": "2026-12-30T19:30:00Z",
+   "round": 18,
+   "player": "Schlager",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Knee injury - 75% chance of playing",
+   "source": "https://fantasy.premierleague.com/"
+  },
+  {
+   "id": 565,
+   "kickoff": "2026-12-30T19:30:00Z",
+   "round": 18,
+   "player": "M.Sangaré",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
+   "id": 569,
+   "kickoff": "2026-12-30T19:30:00Z",
+   "round": 18,
+   "player": "Gonzalo",
+   "reason": "unknown",
+   "oneOff": false,
+   "note": "",
+   "source": "",
+   "tries": 1
+  },
+  {
    "id": 155,
    "kickoff": "2026-12-29T20:15:00Z",
    "round": 18,
@@ -10,7 +262,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": 237,
@@ -21,7 +273,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": 246,
@@ -32,7 +284,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": 249,
@@ -63,7 +315,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": 393,
@@ -74,7 +326,17 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 1
+   "tries": 2
+  },
+  {
+   "id": 114,
+   "kickoff": "2026-12-29T19:30:00Z",
+   "round": 18,
+   "player": "Boscagli",
+   "reason": "injury",
+   "oneOff": true,
+   "note": "Minor issue, kept out as a precaution; available for the next match",
+   "source": "https://www.rotowire.com/soccer/headlines/olivier-boscagli-injury-available-against-manchester-united-555740"
   },
   {
    "id": 129,
@@ -85,7 +347,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": 280,
@@ -126,7 +388,7 @@
    "oneOff": false,
    "note": "",
    "source": "",
-   "tries": 1
+   "tries": 2
   },
   {
    "id": 586,
